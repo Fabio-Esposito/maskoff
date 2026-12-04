@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- MaskOff favicon: a tilted cream card on the navy stage with an orange
+       "M" — brand tokens: bg #110a40, cream #f8e6d1, accent #f27b35, primary #d9325e -->
+  <rect width="64" height="64" rx="14" fill="#110a40"/>
+  <g transform="rotate(-8 32 32)">
+    <rect x="15" y="9" width="34" height="46" rx="6" fill="#f8e6d1" stroke="#000" stroke-width="3"/>
+    <path d="M22 44V21l10 12 10-12v23" fill="none" stroke="#f27b35" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <circle cx="51" cy="13" r="5" fill="#d9325e"/>
+</svg>
